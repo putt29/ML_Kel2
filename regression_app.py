@@ -155,7 +155,7 @@ with tab2:
 
     # -------- Pie Chart --------
     st.write("### Pie Chart: Komposisi Rata-rata Populasi Unggas")
-    avg_pop = df[["ayam_kampung","ayam_pedaging","itik", "ayam_petelor]].mean()
+    avg_pop = df[["ayam_kampung","ayam_pedaging","itik", "ayam_petelor"]].mean()
     fig, ax = plt.subplots()
     ax.pie(avg_pop, labels=avg_pop.index, autopct="%1.1f%%", startangle=90)
     st.pyplot(fig)
@@ -184,4 +184,5 @@ with tab3:
     st.subheader("📁 Preview Dataset")
 
     st.dataframe(df.head())
+
 
